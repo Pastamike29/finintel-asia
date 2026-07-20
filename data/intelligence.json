@@ -1,0 +1,217 @@
+[
+  {
+    "id": "redhook-2026-07",
+    "title": "RedHook returns with expanded Southeast Asian targeting",
+    "summary": "The upgraded Android RAT abuses ADB Wireless Debugging and Shizuku, supports 53 server commands, and expanded from Vietnam to Indonesia. Distribution uses spoofed government and financial websites.",
+    "publishedAt": "2026-07-09T00:00:00.000Z",
+    "source": "Group-IB",
+    "sourceTier": "A",
+    "url": "https://www.group-ib.com/blog/redhook-android-rat-upgraded/",
+    "countries": [
+      "Vietnam",
+      "Indonesia"
+    ],
+    "sectors": [
+      "Financial Services",
+      "Government"
+    ],
+    "actors": [],
+    "malware": [
+      "RedHook"
+    ],
+    "tags": [
+      "Android",
+      "RAT",
+      "Banking fraud",
+      "Credential theft"
+    ],
+    "confidence": "High",
+    "status": "Priority",
+    "analystNote": "Direct regional and finance-themed distribution evidence. Highest-priority item for mobile banking and fraud teams.",
+    "iocs": {
+      "domains": 0,
+      "ips": 0,
+      "hashes": 0
+    }
+  },
+  {
+    "id": "coretax-2026-q2",
+    "title": "Coretax Android banking malware analyzed in Q2 app threat report",
+    "summary": "Security researchers published a new technical analysis of Coretax RAT, an Android banking malware family associated with tax-themed lures and Indonesian victims.",
+    "publishedAt": "2026-07-07T00:00:00.000Z",
+    "source": "Promon",
+    "sourceTier": "A",
+    "url": "https://promon.io/security-news/app-threat-report-q2-2026-coretax-android-banking-malware",
+    "countries": [
+      "Indonesia"
+    ],
+    "sectors": [
+      "Financial Services",
+      "Government"
+    ],
+    "actors": [
+      "GoldFactory-linked ecosystem"
+    ],
+    "malware": [
+      "Coretax RAT"
+    ],
+    "tags": [
+      "Android",
+      "Banking trojan",
+      "Mobile fraud"
+    ],
+    "confidence": "High",
+    "status": "Priority",
+    "analystNote": "Strong fit for Indonesian banking customers and mobile fraud monitoring.",
+    "iocs": {
+      "domains": 3,
+      "ips": 1,
+      "hashes": 8
+    }
+  },
+  {
+    "id": "ransomware-june-2026",
+    "title": "June ransomware landscape highlights APAC financial risk",
+    "summary": "Monthly ransomware tracking warns that adversaries are likely to prioritize financial institutions and other critical sectors across Asia-Pacific through identity, supply-chain, and extortion pressure.",
+    "publishedAt": "2026-07-07T00:00:00.000Z",
+    "source": "CYFIRMA",
+    "sourceTier": "B",
+    "url": "https://www.cyfirma.com/research/tracking-ransomware-jun-2026/",
+    "countries": [
+      "APAC"
+    ],
+    "sectors": [
+      "Financial Services",
+      "Manufacturing",
+      "Government"
+    ],
+    "actors": [
+      "Multiple ransomware groups"
+    ],
+    "malware": [
+      "Ransomware"
+    ],
+    "tags": [
+      "Ransomware",
+      "Monthly landscape",
+      "Identity attacks"
+    ],
+    "confidence": "Medium",
+    "status": "Monitoring",
+    "analystNote": "Strategic warning rather than a confirmed campaign against one bank; useful for monthly leadership reporting.",
+    "iocs": {
+      "domains": 0,
+      "ips": 0,
+      "hashes": 0
+    }
+  },
+  {
+    "id": "darkweb-june-2026",
+    "title": "Dark-web monitoring finds financial access claims in Taiwan and Japan",
+    "summary": "A June breach trend report observed claims involving manufacturers, financial institutions, universities, and account access in Taiwan and Japan. Several claims require further verification.",
+    "publishedAt": "2026-07-09T00:00:00.000Z",
+    "source": "AhnLab ASEC",
+    "sourceTier": "B",
+    "url": "https://asec.ahnlab.com/en/94411/",
+    "countries": [
+      "Taiwan",
+      "Japan"
+    ],
+    "sectors": [
+      "Financial Services",
+      "Manufacturing",
+      "Education"
+    ],
+    "actors": [
+      "Unattributed forum actors"
+    ],
+    "malware": [],
+    "tags": [
+      "Dark web",
+      "Access broker",
+      "Data breach"
+    ],
+    "confidence": "Low",
+    "status": "Needs review",
+    "analystNote": "Relevant geography and sector, but claims are not uniformly verified. Do not publish as confirmed compromise.",
+    "iocs": {
+      "domains": 0,
+      "ips": 0,
+      "hashes": 0
+    }
+  },
+  {
+    "id": "tiny-rct-2026-06",
+    "title": "CL-STA-1062 deploys TinyRCT in Southeast Asia",
+    "summary": "Chinese-speaking attackers targeted government and state-owned energy organizations in Southeast Asia with web shells, Mimikatz, SoftEther VPN, and the custom TinyRCT backdoor.",
+    "publishedAt": "2026-06-25T00:00:00.000Z",
+    "source": "Unit 42",
+    "sourceTier": "A",
+    "url": "https://unit42.paloaltonetworks.com/cl-sta-1062-tinyrct-backdoor/",
+    "countries": [
+      "Southeast Asia",
+      "Taiwan"
+    ],
+    "sectors": [
+      "Government",
+      "Energy"
+    ],
+    "actors": [
+      "CL-STA-1062",
+      "UAT-7237"
+    ],
+    "malware": [
+      "TinyRCT"
+    ],
+    "tags": [
+      "Backdoor",
+      "Espionage",
+      "Critical infrastructure"
+    ],
+    "confidence": "High",
+    "status": "Context",
+    "analystNote": "Strong Asia evidence but no confirmed financial-services victim. Retain as adjacent regional context, not a bank-targeting headline.",
+    "iocs": {
+      "domains": 2,
+      "ips": 3,
+      "hashes": 5
+    }
+  },
+  {
+    "id": "goserpent-2026-07",
+    "title": "GoSerpent campaign maintains long-term access in Southeast Asia",
+    "summary": "A previously undocumented backdoor was reported in a long-running espionage campaign against government and diplomatic targets in Southeast Asia, with no confirmed financial victim in the public report.",
+    "publishedAt": "2026-07-17T00:00:00.000Z",
+    "source": "Kaspersky / media reporting",
+    "sourceTier": "B",
+    "url": "https://www.techradar.com/pro/security/dangerous-new-goserpent-malware-is-apparently-on-the-hunt-for-government-secrets",
+    "countries": [
+      "Southeast Asia"
+    ],
+    "sectors": [
+      "Government",
+      "Diplomatic"
+    ],
+    "actors": [
+      "Unattributed"
+    ],
+    "malware": [
+      "GoSerpent",
+      "Stowaway",
+      "TmcLoader"
+    ],
+    "tags": [
+      "Backdoor",
+      "Espionage",
+      "Long dwell time"
+    ],
+    "confidence": "Medium",
+    "status": "Context",
+    "analystNote": "Current and regional, but financial-sector relevance is unconfirmed. Useful only as threat-environment context.",
+    "iocs": {
+      "domains": 0,
+      "ips": 0,
+      "hashes": 0
+    }
+  }
+]

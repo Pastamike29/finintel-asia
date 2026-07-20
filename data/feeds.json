@@ -1,0 +1,5 @@
+[
+  { "id": "unit42", "name": "Unit 42", "url": "https://unit42.paloaltonetworks.com/feed/", "tier": "A", "enabled": true },
+  { "id": "securelist", "name": "Kaspersky Securelist", "url": "https://securelist.com/feed/", "tier": "A", "enabled": true },
+  { "id": "thehackernews", "name": "The Hacker News", "url": "https://feeds.feedburner.com/TheHackersNews", "tier": "B", "enabled": true }
+]
